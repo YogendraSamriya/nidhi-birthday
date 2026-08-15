@@ -1,0 +1,313 @@
+.birthday {
+  position: relative;
+
+  min-height: 100vh;
+  min-height: 100svh;
+
+  width: 100%;
+
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    radial-gradient(
+      circle at 50% 25%,
+      rgba(190, 60, 120, 0.2),
+      transparent 35%
+    ),
+    linear-gradient(
+      160deg,
+      #090509,
+      #190914,
+      #080408
+    );
+}
+
+.birthday-content {
+  position: relative;
+  z-index: 5;
+
+  width: min(92%, 430px);
+
+  padding: 35px 15px;
+
+  text-align: center;
+}
+
+.birthday-sparkle {
+  display: flex;
+  justify-content: center;
+
+  margin-bottom: 15px;
+
+  color: #f3b9d0;
+}
+
+.birthday-top-text {
+  font-size: 13px;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+
+  color: #b99aa8;
+
+  margin-bottom: 15px;
+}
+
+.birthday h1 {
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: clamp(39px, 10vw, 56px);
+
+  line-height: 1.05;
+
+  font-weight: 400;
+
+  color: #fff7fb;
+}
+
+.birthday h1 span {
+  display: block;
+
+  margin-top: 8px;
+
+  background: linear-gradient(
+    90deg,
+    #f2aac8,
+    #ffffff,
+    #e88bb5
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  color: transparent;
+}
+
+/* Photo */
+
+.birthday-photo-wrapper {
+  position: relative;
+
+  width: 235px;
+  height: 285px;
+
+  margin: 30px auto 25px;
+}
+
+.photo-glow {
+  position: absolute;
+
+  inset: -20px;
+
+  border-radius: 50%;
+
+  background: rgba(219, 82, 137, 0.25);
+
+  filter: blur(35px);
+
+  z-index: -1;
+}
+
+.birthday-photo {
+  width: 100%;
+  height: 100%;
+
+  padding: 6px;
+
+  border-radius: 120px 120px 25px 25px;
+
+  background: linear-gradient(
+    135deg,
+    #f0a8c4,
+    #ffffff,
+    #b94d7c
+  );
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.5);
+
+  overflow: hidden;
+}
+
+.birthday-photo img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  border-radius: 115px 115px 20px 20px;
+
+  display: block;
+}
+
+.photo-heart {
+  position: absolute;
+
+  bottom: 5px;
+  right: -12px;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #b94f7d;
+
+  color: white;
+
+  border: 3px solid #180914;
+
+  box-shadow:
+    0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Message */
+
+.birthday-message {
+  color: #cdbac4;
+
+  font-size: 15px;
+
+  line-height: 1.7;
+}
+
+/* Music */
+
+.music-button {
+  margin-top: 22px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  padding: 12px 19px;
+
+  border-radius: 30px;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  background: rgba(255, 255, 255, 0.06);
+
+  color: #f3d7e3;
+
+  font-size: 13px;
+
+  cursor: pointer;
+}
+
+/* Continue */
+
+.continue-button {
+  display: flex;
+
+  margin: 25px auto 0;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  background: transparent;
+
+  border: none;
+
+  color: #c986a5;
+
+  font-size: 14px;
+
+  cursor: pointer;
+}
+
+.continue-button span {
+  font-size: 20px;
+}
+
+/* Background glow */
+
+.birthday-glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  filter: blur(80px);
+
+  pointer-events: none;
+}
+
+.birthday-glow-one {
+  width: 220px;
+  height: 220px;
+
+  top: -80px;
+  left: -80px;
+
+  background: rgba(200, 70, 130, 0.13);
+}
+
+.birthday-glow-two {
+  width: 250px;
+  height: 250px;
+
+  right: -100px;
+  bottom: -100px;
+
+  background: rgba(130, 50, 170, 0.12);
+}
+
+/* Hearts */
+
+.birthday-heart {
+  position: absolute;
+
+  z-index: 2;
+
+  color: rgba(232, 120, 164, 0.3);
+
+  pointer-events: none;
+}
+
+.heart-left {
+  top: 25%;
+  left: 7%;
+}
+
+.heart-right {
+  top: 35%;
+  right: 7%;
+}
+
+/* Small screens */
+
+@media (max-height: 700px) {
+  .birthday-content {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .birthday-photo-wrapper {
+    width: 190px;
+    height: 225px;
+
+    margin: 20px auto;
+  }
+
+  .birthday h1 {
+    font-size: 38px;
+  }
+
+  .birthday-message {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,306 @@
+.final-surprise {
+  position: relative;
+
+  min-height: 100vh;
+  min-height: 100svh;
+
+  width: 100%;
+
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    radial-gradient(
+      circle at 50% 35%,
+      rgba(210, 70, 130, 0.2),
+      transparent 38%
+    ),
+    linear-gradient(
+      160deg,
+      #080408,
+      #190913,
+      #080408
+    );
+
+  color: white;
+}
+
+.final-container {
+  position: relative;
+  z-index: 5;
+
+  width: min(90%, 430px);
+
+  padding: 40px 10px;
+
+  text-align: center;
+}
+
+/* Heart */
+
+.final-heart {
+  display: flex;
+
+  justify-content: center;
+
+  margin-bottom: 25px;
+}
+
+.heart-circle {
+  width: 115px;
+  height: 115px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  color: #e58aad;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(224, 100, 145, 0.25),
+      rgba(224, 100, 145, 0.04)
+    );
+
+  border: 1px solid rgba(235, 139, 173, 0.25);
+
+  box-shadow:
+    0 0 60px rgba(218, 83, 136, 0.25);
+}
+
+/* Heading */
+
+.final-small {
+  color: #aa8d9a;
+
+  font-size: 12px;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+
+  margin-bottom: 15px;
+}
+
+.final-container h1 {
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-weight: 400;
+
+  font-size: clamp(42px, 11vw, 58px);
+
+  line-height: 1.05;
+
+  color: #fff7fb;
+}
+
+.final-container h1 span {
+  display: block;
+
+  margin-top: 8px;
+
+  color: #e4a0bc;
+}
+
+/* Message */
+
+.final-message {
+  margin-top: 28px;
+
+  color: #c2adb7;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
+.final-message p {
+  margin-bottom: 17px;
+}
+
+/* Wish */
+
+.wish-section {
+  margin-top: 30px;
+}
+
+.wish-section > p {
+  color: #d5bbc7;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: 16px;
+
+  margin-bottom: 17px;
+}
+
+.wish-button {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  padding: 14px 25px;
+
+  border-radius: 50px;
+
+  border: 1px solid rgba(238, 148, 180, 0.35);
+
+  background:
+    linear-gradient(
+      135deg,
+      #d65d91,
+      #9d3f70
+    );
+
+  color: white;
+
+  font-size: 14px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 12px 35px rgba(184, 55, 108, 0.3);
+}
+
+/* Wish complete */
+
+.wish-complete {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin-top: 35px;
+
+  color: #e6a2bd;
+}
+
+.wish-complete p {
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: 19px;
+
+  color: #e6c4d2;
+}
+
+.wish-complete span {
+  color: #95808b;
+
+  font-size: 13px;
+}
+
+/* Footer */
+
+.final-footer {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  margin-top: 55px;
+
+  color: #77636e;
+
+  font-size: 11px;
+
+  letter-spacing: 1px;
+}
+
+.final-footer svg {
+  color: #bd6487;
+}
+
+/* Background glows */
+
+.final-glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  filter: blur(90px);
+
+  pointer-events: none;
+}
+
+.final-glow-one {
+  width: 260px;
+  height: 260px;
+
+  top: -120px;
+  left: -100px;
+
+  background: rgba(190, 55, 120, 0.12);
+}
+
+.final-glow-two {
+  width: 280px;
+  height: 280px;
+
+  right: -130px;
+  bottom: -130px;
+
+  background: rgba(120, 45, 170, 0.1);
+}
+
+/* Stars */
+
+.final-star {
+  position: absolute;
+
+  color: rgba(235, 170, 196, 0.45);
+
+  z-index: 2;
+}
+
+.star-one {
+  top: 20%;
+  left: 12%;
+}
+
+.star-two {
+  top: 27%;
+  right: 12%;
+}
+
+/* Small screen */
+
+@media (max-height: 700px) {
+  .final-container {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .heart-circle {
+    width: 90px;
+    height: 90px;
+  }
+
+  .final-heart {
+    margin-bottom: 18px;
+  }
+
+  .final-message {
+    margin-top: 20px;
+
+    font-size: 14px;
+  }
+
+  .final-footer {
+    margin-top: 30px;
+  }
+}
